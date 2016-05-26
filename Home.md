@@ -1,5 +1,2 @@
-Welcome to the MittleiderGardeningPlus wiki!
+Welcome to the Mittleider Gardening Plus wiki!
 
-Topics:
-* Nutrition
-* 
