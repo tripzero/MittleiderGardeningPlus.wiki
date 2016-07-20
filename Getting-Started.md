@@ -43,8 +43,7 @@ evaporate before reaching the leaves.
 The course book outlines a method of watering just inches above the soil using PVC pipe
 with very small holes.  This method requires pressure to work.
 
-A great place to learn more can be found here:
-https://github.com/tripzero/MittleiderGardeningPlus/blob/master/Absolutes%20and%20relationships%20of%20nutrients%20in%20the%20growing%20medium%20-%20Mark%20Taylor.md
+A great place to learn more can be found here: [[Absolutes and relationships of nutrients in the growing medium|Absolutes and relationships of nutrients in the growing medium]]
 
 ###Nutrition
 The most important nutrients are Nitrogen (N), Phosphorus (P) and Potassium (P).  There 
@@ -65,9 +64,7 @@ addition.
 ##Plant Medium
 
 Mittleider Gardening Plus differs from the course book in the medium used.  MGP recommends a
-PH corrected soil medium found here:
-
-https://github.com/tripzero/MittleiderGardeningPlus/blob/master/PH-correct-growing-medium.md
+PH corrected soil medium found here: [[PH-correct-growing-medium| PH correct growing medium]]
 
 Raised beds are recommended but not required.  The Method contains instructions on how to do 
 traditional rows and raised beds.
@@ -79,9 +76,7 @@ book lacks water-soluable calcium.  Calcium is essential for the uptake and mobi
 other nutrients so a whole number of deficiencies can result if calcium isn't found in a 
 water soluable form.
 
-The recipe can be found here:
-
-https://github.com/tripzero/MittleiderGardeningPlus/blob/master/weekly_feed.md
+The recipe can be found here: [[Weekly Feed| Weekly Feed]]
 
 ##Maximizing space
 In order to get the most out of available land and to avoid competition among plants, the 
