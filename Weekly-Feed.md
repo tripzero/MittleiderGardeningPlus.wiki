@@ -19,7 +19,7 @@
 * 12 grams (2 1/4 Tbsp.) Borax
 * 2 ½ pounds Calcium Chloride
 
-In a container of it's own, we will add the Borax to the Epsom salt.... 6 pounds 12 grams in weight now.
+In a container of its own, we will add the Borax to the Epsom salt.... 6 pounds 12 grams in weight now.
 
 * 2 ½ pounds of Calcium Chloride in its own container.
 * 25 pounds 16-16-16 in a bag.
@@ -27,7 +27,7 @@ In a container of it's own, we will add the Borax to the Epsom salt.... 6 pounds
 For each square foot of grow area mix:
 
 * 3 grams of 16-16-16
-* 0.7 gramsEpsom/Borax
+* 0.7 grams Epsom/Borax
 * 0.3 grams Calcium Chloride
 
 Application Rate when mixed evenly, 4 grams per square foot of planting area.
