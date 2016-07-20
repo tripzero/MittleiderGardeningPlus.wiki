@@ -1,6 +1,6 @@
 #Getting Started
 
-## Genisis
+## Genesis
 The Mittleider method of gardening was designed by Honorary Dr. Jacob Mittleider.  It aims to 
 provide an affordable  and general gardening system that both simplifies effort but also 
 covers a wide variety of plants.  More details of his method can be found in the Mittleider 
@@ -19,8 +19,8 @@ and in the Weekly Feed composition.
 
 ###Light
 Plants need light.  Different plants need different amounts.  Understand your plant's needs 
-and design your garden accordingly.  For example, put talling plants that need more sun 
-facing the sun.  Partial sun plants can be shaded a bit by the taller ones.  Shorter plants
+and design your garden accordingly.  For example, put taller plants that need more sun 
+facing the sun.  Partial sun plants can be shaded a bit by the taller ones.  Place shorter plants
 that need full sun in front of the taller ones facing the sun.
 
 
@@ -29,14 +29,14 @@ During the seedling stage, get light to the seedling as soon as it pops.
 ###Temperature
 You can grow any plant anywhere as long as you understand its light and temperature 
 requirements.  The course book provides some tricks to extend your growing with the use of
-in-the-garden greenhouses and provides a seedhouse and full greenhoues design.
+in-the-garden greenhouses and provides a seedhouse and full greenhouse design.
 
 ###Water
-Plants absorb nutrients in the water.  Water is also essential for photosythesis.  The PH 
+Plants absorb nutrients in the water.  Water is also essential for photosynthesis.  The PH 
 of your water matters.  Plants cannot uptake nutrients if your PH is too high.  PH is 
 especially important during the seedling phase.
 
-Absorbtion happens in the roots, so that's the place where watering is recommended.
+Absorption happens in the roots, so that's the place where watering is recommended.
 Watering leaves and other parts of the plant can introduce disease or infection and can 
 evaporate before reaching the leaves.
 
@@ -48,7 +48,7 @@ A great place to learn more can be found here: [[Absolutes and relationships of 
 ###Nutrition
 The most important nutrients are Nitrogen (N), Phosphorus (P) and Potassium (P).  There 
 are several other nutrients that plants need.  The Mittleider method suggests that soil be 
-ammended if possible to include all the nutrients the plant needs.  The ammendment process 
+amended if possible to include all the nutrients the plant needs.  The amendment process 
 is done weekly and is called the "Weekly Feed".
 
 ###Competition
@@ -81,8 +81,8 @@ The recipe can be found here: [[Weekly Feed| Weekly Feed]]
 ##Maximizing space
 In order to get the most out of available land and to avoid competition among plants, the 
 Mittleider method suggests building T-frames and growing vine plants (like melons and 
-tomatoes) vertically up a trelis system.  The T-frames allow proper spacing as plants are 
-staggared where every other plant in the row/bed grows away from the plant next to it in a 
+tomatoes) vertically up a trellis system.  The T-frames allow proper spacing as plants are 
+staggered where every other plant in the row/bed grows away from the plant next to it in a 
 "V"-shape.
 
 The construction instructions of the T-frames is in the course book.
