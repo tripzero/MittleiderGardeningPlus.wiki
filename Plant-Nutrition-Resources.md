@@ -1,1 +1,1 @@
-[NPK Industries plant nutrition class](https://www.youtube.com/watch?v=6h8h0LhMtFU&feature=youtu.be)
+[NPK Industries plant nutrition class - Video](https://www.youtube.com/watch?v=6h8h0LhMtFU&feature=youtu.be)
