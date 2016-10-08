@@ -1,0 +1,24 @@
+"Extra crispy" verses “plant ready”
+I find it amusing that the description “Extra Crispy” was given to a specific recipe used by many Gardeners attempting to apply the “Mittleider method” of feeding plants.
+While this mix appears to be complete given the overall strategy of the “pre-plant” and “weekly feed” combination..... when a little science is applied, we find a serious problem.
+To begin, we have a preplant mix that is applied to beds containing sawdust/sand or another similarly inert mixture that is 8 inches deep atop the native soil below. The “preplant” mix is made up of Borax, Epsom salt, Lime, gypsum and the weekly feed. Not including the weekly feed.... Borax, Epsom salt, lime, and gypsum contain the plant essential elements..... boron, magnesium, sulfur, and calcium.
+The components that make up the “weekly feed” are a NPK fertilizer blend ranging from 13-13-13 to 16-16-16, Epsom salt, and a “Magic Mix”. The elements known to exist in these 3 components are nitrogen, phosphorous, potassium, magnesium, and sulfur. 
+If one were to accept the “expected analysis” of the magic mix, we can say that boron, manganese, zinc, copper, iron and molybdenum are present as well.
+As a system, the preplant together with the weekly feed mix and your water supply (chloride) does contain some form of all known elements that are essential to plant growth.
+Now the science. To begin, all nutrients that plants use must be in an ionic form, meaning it must be completely dissolved into the water that is taken up by the roots. To be specific it must be water soluble. It is well known that all NPK (16-16-16) products are water soluble. As well the boron within Borax and the magnesium and sulfur in Epsom salt are water soluble.
+This leaves us with the Magic Mix, the lime, and gypsum as the final components to look at. 
+We can only assume the Magic mix is a water soluble mix of the micro nutrients boron, manganese, iron,zinc, copper and molybdenum.
+The final nutrient is calcium, and before we get into the specifics of supply, let's discuss need.
+Calcium is a very critical nutrient for plants as well as for the soil or growing medium that surrounds a plant's root zone. To name just a few, calcium plays key rolls in photosynthesis, transport of other nutrients and the development of both new growth and fruit or seed production in plants. The fact is, many plants in your garden will uptake as much calcium as they do potassium. 
+In the soil, salts from fertilizers (organic or inorganic) attach directly to the root system and block water uptake. Calcium drives away the salts that all fertilizers contain and enables the proper uptake of the water.... which contains the ionic form of all nutrients.
+So here is the problem. There is absolutely zero soluble calcium in the “weekly feed”. 
+The “preplant” uses either (or both) Lime or gypsum and is claimed to be a suitable source of calcium.
+However, lime is merely crushed limestone or finely ground limestone which in turn is primarily the chemical compound..... calcium carbonate. Calcium carbonate is classified as insoluble, meaning it will not dissolve in water. This leaves the calcium contained in this material (lime) completely useless to plants. Lime can take years to become even slightly soluble in your soil …..if ever given ph values and many other factors.
+Gypsum is also mistakenly used as a viable form of calcium for plants in this recipe. Gypsum is the chemical compound.... calcium sulfate dihydrate. It is classified as slightly soluble. In fact when 100 grams of gypsum is added to 100 grams of 80 degree (Fahrenheit) water, only 0.26 of a gram will dissolve. In a sawdust/sand bed 8 inches deep with only lime or gypsum present, there is for all intents and purposes......near zero usable calcium for your plants.
+The greater problem was from day one when the weekly feed was watered down to make the “constant feed” for your seedlings. From the day your plants sprouted, they were getting no calcium whatsoever. The roots were getting the salts from the fertilizer attached to them, blocking proper water/nutrient uptake. This continues through transplanting into the sawdust/sand which is void of any real calcium as well. Plants are doomed unless by some miracle the roots make it down to original soil where there may be a supply of soluble calcium.
+This is why there are so many posts of pictures depicting yellow, brown, and deformed looking leaves on plants. They are deficient most every nutrient because water/nutrient uptake is poor. 
+The “Extra Crispy” recipe suggests extra crispy plants to me.
+The only viable long term solution for this recipe is to add one single ingredient that is 100% water soluble and plant ready...calcium chloride. 
+As little as one half a gram per square square foot of grow area will dramatically change your garden. 
+To learn more check out Mittleider Gardening Plus on Facebook.
+Mark
