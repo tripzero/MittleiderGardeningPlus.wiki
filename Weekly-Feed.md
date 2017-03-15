@@ -28,7 +28,7 @@ For each square foot of grow area mix:
 
 * 3 grams of 16-16-16
 * 0.7 grams Epsom/Borax
-* 0.3 grams Calcium Chloride
+* 0.5 grams Calcium Chloride
 
 Application Rate when mixed evenly, 4 grams per square foot of planting area.
 
