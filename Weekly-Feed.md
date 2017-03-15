@@ -30,7 +30,7 @@ For each square foot of grow area mix:
 * 0.7 grams Epsom/Borax
 * 0.5 grams Calcium Chloride
 
-Application Rate when mixed evenly, 4 grams per square foot of planting area.
+Application Rate when mixed evenly, 4.2 grams per square foot of planting area.
 
 For a standard Mittleider 18”x 30' (45 sq. foot bed), mix:
 
