@@ -10,7 +10,7 @@
 * 4 grams copper sulfate
 * 8 grams zinc sulfate
 * 12 grams Manganese sulfate
-* 4 grams molybdenum sulfate
+* 3 grams molybdenum sulfate
 
 ##With 16-16-16:
 
