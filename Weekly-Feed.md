@@ -1,4 +1,4 @@
-##Weekly feed:
+** Mittleider's "Weekly feed" formula**
 
 * 9 lbs Calcium Nitrate
 * 4 lbs Ammonium Nitrate 
@@ -6,15 +6,25 @@
 * 4 and ½ lbs Potassium sulfate or chloride
 * 6 lbs epsom salt
 * 12 grams borax
-* 8 oz iron sulfate 
+* 8 oz iron sulfate (use iron Chelate)
 * 4 grams copper sulfate
 * 8 grams zinc sulfate
 * 12 grams Manganese sulfate
 * 3 grams molybdenum sulfate
+__________________________________________________________________________________________________________________________
 
-##With 16-16-16:
+**Formula for Micro mix**
+* 12 grams borax
+* 8 oz iron chelate
+* 4 grams copper sulfate
+* 8 grams zinc sulfate
+* 12 grams Manganese sulfate
+* 3 grams molybdenum sulfate
+__________________________________________________________________________________________________________________________
 
-* 25 pounds 16-16-16 NPK product
+**Simplified Weekly feed**
+
+* 25 pounds 16-16-16 NPK product with micro mix added 
 * 6 pounds Epsom Salt
 * 12 grams (2 1/4 Tbsp.) Borax
 * 2 ½ pounds Calcium Chloride
