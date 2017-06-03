@@ -19,14 +19,13 @@ ________________________________________________________________________________
 * 4 grams copper sulfate
 * 8 grams zinc sulfate
 * 12 grams Manganese sulfate
-* 3 grams molybdenum sulfate
+* 3 grams Sodium Molybdate
 __________________________________________________________________________________________________________________________
 
 **Simplified Weekly feed**
 
 * 25 pounds 16-16-16 NPK product with micro mix added 
 * 6 pounds Epsom Salt
-* 12 grams (2 1/4 Tbsp.) Borax
 * 2 ½ pounds Calcium Chloride
 
 In a container of its own, we will add the Borax to the Epsom salt.... 6 pounds 12 grams in weight now.
@@ -37,7 +36,7 @@ In a container of its own, we will add the Borax to the Epsom salt.... 6 pounds 
 For each square foot of grow area mix:
 
 * 3 grams of 16-16-16
-* 0.7 grams Epsom/Borax
+* 0.7 grams Epsom
 * 0.5 grams Calcium Chloride
 
 Application Rate when mixed evenly, 4.2 grams per square foot of planting area.
@@ -45,7 +44,7 @@ Application Rate when mixed evenly, 4.2 grams per square foot of planting area.
 For a standard Mittleider 18”x 30' (45 sq. foot bed), mix:
 
 * 135 grams (2/3 c.) 16-16-16
-* 31 grams (2 1/4 Tbsp.) Epsom/Borax
+* 31 grams (2 1/4 Tbsp.) Epsom
 * 13 grams (1 scant Tbsp.) calcium chloride
 
 8-10 oz for a 18” x 30' bed each week.
