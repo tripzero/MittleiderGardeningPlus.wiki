@@ -1,6 +1,6 @@
-##Preventing and correcting nutrient deficiencies in your garden
+Preventing and correcting nutrient deficiencies in your garden
 
-**By Mark Taylor
+By Mark Taylor
 
 A productive garden starts with the soil. It is rare that our backyards are light rich soils packed with organic matter and fully garden ready. We usually get stuck with sand, clay, and rock. In most cases we find ourselves amending the soil with a variety of methods.
 Keeping in mind that PH is a tremendous concern, we should test the growing medium we are using be it dirt in our backyard, or a custom mix we are placing in raised beds or some type of container. 
